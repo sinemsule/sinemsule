@@ -1,6 +1,11 @@
-﻿# Hi, I’m Sinem Şule Güder
+![Sinem Şule Güder — Computer Engineering · Network security, threat detection and machine learning](assets/banner.svg)
 
-Computer engineering student exploring **network security**, **threat detection** and **machine learning**.
+<p align="center">
+  <img src="assets/python.svg" alt="Python" height="35">
+  <img src="assets/linux.svg" alt="Linux" height="35">
+  <img src="assets/docker.svg" alt="Docker" height="35">
+  <img src="assets/wireshark.svg" alt="Wireshark" height="35">
+</p>
 
 ## About me
 
@@ -13,6 +18,15 @@ I’m interested in how a security analyst can tell an unusual event from a real
 - How to test data pipelines when an API fails or returns unexpected data
 
 ## Technical skills
+
+<p align="center">
+  <img src="assets/c.svg" alt="C" height="28">
+  <img src="assets/git.svg" alt="Git" height="28">
+  <img src="assets/pandas.svg" alt="pandas" height="28">
+  <img src="assets/pytorch.svg" alt="PyTorch" height="28">
+  <img src="assets/scikitlearn.svg" alt="scikit-learn" height="28">
+  <img src="assets/streamlit.svg" alt="Streamlit" height="28">
+</p>
 
 | Area | Tools and methods |
 | --- | --- |
@@ -40,8 +54,12 @@ The first lab run produced an alert on tunnel traffic. My next step is to measur
 
 ## GitHub statistics
 
-[7 public project repositories](https://github.com/sinemsule?tab=repositories) · 3 stars across my projects · December 2026 snapshot, excluding this profile README.
+[![Public GitHub repository statistics and primary languages](assets/statistics.svg)](https://github.com/sinemsule?tab=repositories)
+
+<sub>Public repositories only · Languages by repository count · Updated daily via GitHub Actions</sub>
 
 ## Contact
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/sinem-%C5%9Fule-g%C3%BCder-811682287/)
+
+<sub>Technology logos from [Simple Icons](https://github.com/simple-icons/simple-icons).</sub>

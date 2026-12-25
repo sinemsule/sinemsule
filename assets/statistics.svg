@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="156" viewBox="0 0 1080 156" font-family="Segoe UI,Arial,sans-serif">
+<g transform="translate(0,0)">
+    <rect width="190" height="156" rx="16" fill="#0c2134"/>
+    <text x="24" y="45" font-size="21" fill="#c1dbed">Public repos</text>
+    <text x="22" y="119" font-size="62" font-weight="bold" fill="#66e4d1">8</text></g>
+<g transform="translate(202,0)">
+    <rect width="190" height="156" rx="16" fill="#0c2134"/>
+    <text x="24" y="45" font-size="21" fill="#c1dbed">Stars</text>
+    <text x="22" y="119" font-size="62" font-weight="bold" fill="#66e4d1">3</text></g>
+<g transform="translate(404,0)">
+    <rect width="190" height="156" rx="16" fill="#0c2134"/>
+    <text x="24" y="45" font-size="21" fill="#c1dbed">Followers</text>
+    <text x="22" y="119" font-size="62" font-weight="bold" fill="#66e4d1">2</text></g>
+<rect x="606" width="474" height="156" rx="16" fill="#0c2134"/><text x="630" y="45" fill="#c1dbed" font-size="21">Top languages</text>
+<rect x="630.00" y="68" width="280.00" height="14" rx="5" fill="#66e4d1"/><text x="630" y="122" fill="#66e4d1" font-size="18">Python · 4</text>
+<rect x="914.00" y="68" width="67.00" height="14" rx="5" fill="#8cbffc"/><text x="772" y="122" fill="#8cbffc" font-size="18">C · 1</text>
+<rect x="985.00" y="68" width="67.00" height="14" rx="5" fill="#f7c868"/><text x="914" y="122" fill="#f7c868" font-size="18">HTML · 1</text>
+</svg>
