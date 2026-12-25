@@ -12,7 +12,7 @@
     <text x="24" y="45" font-size="21" fill="#c1dbed">Followers</text>
     <text x="22" y="119" font-size="62" font-weight="bold" fill="#66e4d1">2</text></g>
 <rect x="606" width="474" height="156" rx="16" fill="#0c2134"/><text x="630" y="45" fill="#c1dbed" font-size="21">Top languages</text>
-<rect x="630.00" y="68" width="280.00" height="14" rx="5" fill="#66e4d1"/><text x="630" y="122" fill="#66e4d1" font-size="18">Python · 4</text>
-<rect x="914.00" y="68" width="67.00" height="14" rx="5" fill="#8cbffc"/><text x="772" y="122" fill="#8cbffc" font-size="18">C · 1</text>
-<rect x="985.00" y="68" width="67.00" height="14" rx="5" fill="#f7c868"/><text x="914" y="122" fill="#f7c868" font-size="18">HTML · 1</text>
+<rect x="630.00" y="68" width="300.29" height="14" rx="5" fill="#66e4d1"/><text x="630" y="122" fill="#66e4d1" font-size="18">Python · 5</text>
+<rect x="934.29" y="68" width="56.86" height="14" rx="5" fill="#8cbffc"/><text x="772" y="122" fill="#8cbffc" font-size="18">C · 1</text>
+<rect x="995.14" y="68" width="56.86" height="14" rx="5" fill="#f7c868"/><text x="914" y="122" fill="#f7c868" font-size="18">HTML · 1</text>
 </svg>
